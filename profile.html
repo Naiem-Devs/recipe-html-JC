@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html class="no-js" lang="">
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="x-ua-compatible" content="ie=edge" />
+		<title>profile</title>
+		<meta name="description" content="" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="shortcut icon" type="image/x-icon" href="#" />
+		<!-- Place favicon.ico in the root directory -->
+
+		<!-- CSS here -->
+		<link rel="stylesheet" href="assets/css/style.css" />
+	</head>
+	<body class="">
+		<!-- header-area START -->
+		<div class="header-area">
+			<div class="container">
+				<div class="header__content">
+					<div class="">
+						<h4>profile</h4>
+						<p>Your saved filters & settings</p>
+					</div>
+					<a href="" class="back-link"><img src="assets/img/arrows_back.svg" alt="" /></a>
+				</div>
+			</div>
+		</div>
+
+		<!-- header-area END -->
+
+		<main>
+			<!--------- Section START ---------->
+			<section class="profile-area">
+				<div class="container">
+					<div class="user__profile">
+						<picture><img src="assets/img/user.svg" alt="" /></picture>
+						<div class="">
+							<p>User Name</p>
+							<span>Free Plan</span>
+						</div>
+					</div>
+				</div>
+				<div class="container">
+					<div class="Membership-content">
+						<h5>Membership</h5>
+						<div class="mm-box">
+							<p>Current Plan: Free</p>
+							<div class="flex">
+								<a href="" class="ylw">Premium</a>
+								<a href="" class="blue">advance</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="container">
+					<div class="Settings__blk">
+						<h5>Settings</h5>
+						<ul>
+							<li>
+								<p>Dark Mode</p>
+								<button class="">
+									<!-- Rounded switch -->
+									<label class="switch">
+										<input type="checkbox" />
+										<span class="slider round"></span>
+									</label>
+								</button>
+							</li>
+							<li>
+								<p>Highlight Mode <img src="assets/img/info.svg" alt="" /></p>
+								<button type="button" class="hLite-btn">
+									<!-- Rounded switch -->
+									<label class="switch">
+										<input type="checkbox" />
+										<span class="slider round"></span>
+									</label>
+								</button>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="container">
+					<div class="filter-check">
+						<h5>Allergy Filters</h5>
+						<ul>
+							<li>
+								<input type="checkbox" id="ck-1" />
+								<label for="ck-1">Gluten-Free <img src="assets/img/info.svg" alt="" /></label>
+							</li>
+							<li>
+								<input type="checkbox" id="ck-2" />
+								<label for="ck-2">Peanut-Free <img src="assets/img/info.svg" alt="" /></label>
+							</li>
+							<li>
+								<input type="checkbox" id="ck-3" />
+								<label for="ck-3"> Tree Nut-Free<img src="assets/img/info.svg" alt="" /></label>
+							</li>
+							<li>
+								<input type="checkbox" id="ck-4" />
+								<label for="ck-4">Dairy-Free <img src="assets/img/info.svg" alt="" /></label>
+							</li>
+						</ul>
+					</div>
+
+					<div class="filter-check">
+						<h5>Lifestyle Filters</h5>
+						<ul>
+							<li>
+								<input type="checkbox" id="ck-11" />
+								<label for="ck-1">vegan <img src="assets/img/info.svg" alt="" /></label>
+							</li>
+							<li>
+								<input type="checkbox" id="ck-12" checked />
+								<label for="ck-12">Vegetarian <img src="assets/img/info.svg" alt="" /></label>
+							</li>
+							<li>
+								<input type="checkbox" id="ck-13" />
+								<label for="ck-13">Pescatarian <img src="assets/img/info.svg" alt="" /></label>
+							</li>
+							<li>
+								<input type="checkbox" id="ck-14" />
+								<label for="ck-14">No Pork <img src="assets/img/info.svg" alt="" /></label>
+							</li>
+						</ul>
+					</div>
+					<small class="filter-total">1 filters active</small>
+					<a href="" class="add-btn">Save Settings</a>
+				</div>
+			</section>
+			<!--------- Section End ---------->
+		</main>
+
+		<!-- JS here -->
+		<script>
+			var darkbtn = document.querySelector(".dark-btn");
+			var body = document.querySelector("body");
+			darkbtn.addEventListener("click", (e) => {
+				
+
+				body.classList.toggle("dark");
+			});
+		</script>
+	</body>
+</html>
